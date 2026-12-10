@@ -13,7 +13,7 @@
   <p class="crumbs"><a href="/">ktkkumamoto</a> / <a href="/snowdome/">SnowDome</a> / プライバシーポリシー</p>
 
   <h1>プライバシーポリシー</h1>
-  <p class="meta">対象: スノードーム - 癒しの風景 / Snow Globe - Relaxing Seasons（Android・<code>com.ktk.snowdome</code>）／ 最終更新: 2026年11月30日 ／ <a href="/snowdome/privacy/en/">English</a></p>
+  <p class="meta">対象: スノードーム - 癒しの風景 / Snow Globe - Relaxing Seasons（Android / iOS・<code>com.ktk.snowdome</code>）／ 最終更新: 2026年12月10日 ／ <a href="/snowdome/privacy/en/">English</a></p>
 
   <p class="lead">
     SnowDome（以下「本アプリ」）における利用者情報の取り扱いについて説明します。
@@ -28,7 +28,7 @@
     次のような情報を取得することがあります。
   </p>
   <ul>
-    <li>広告識別子（Android 広告 ID）</li>
+    <li>広告識別子（Android は広告 ID、iOS は Apple の広告識別子 IDFA）</li>
     <li>端末の種類、OS のバージョン、画面サイズなどの端末情報</li>
     <li>IP アドレスから推定されるおおよその地域</li>
     <li>広告の表示・クリックに関する記録</li>
@@ -75,8 +75,19 @@
     同意の内容に応じて、パーソナライズされた広告またはパーソナライズされていない広告が配信されます。
   </p>
   <p>
-    Android の設定から広告 ID をリセットまたは削除することで、広告のパーソナライズを制限できます。
+    iOS では、これに加えて Apple の「トラッキングの許可を求める」ダイアログ
+    （App Tracking Transparency）が初回起動時に表示されます。
+    許可をいただいた場合にのみ、Apple の広告識別子（IDFA）が広告の配信と効果測定に使われます。
+    <strong>許可しなくても、本アプリのすべての機能がこれまでどおり使えます。</strong>
+    表示される広告がお客様の興味に合いにくくなるだけです。
   </p>
+  <p>
+    広告のパーソナライズは、お使いの端末の設定からいつでも制限できます。
+  </p>
+  <ul>
+    <li>Android: 設定から広告 ID をリセットまたは削除する</li>
+    <li>iOS: 「設定」→「プライバシーとセキュリティ」→「トラッキング」で許可を取り消す</li>
+  </ul>
 
   <h2>3. 第三者への送信</h2>
   <p>
@@ -91,8 +102,9 @@
       Google はこれを広告の配信と効果測定に使用します。
     </li>
     <li>
-      <strong>Google Play 開発者サービス（AR）</strong><br>
-      AR の平面認識のために、カメラ映像を端末上で処理します。
+      <strong>AR の平面認識</strong><br>
+      Android では Google Play 開発者サービス（AR）、iOS では Apple の ARKit を使って、
+      机や床を見つけるためにカメラ映像を端末上で処理します。
       映像そのものを外部へ送ることはありません。
     </li>
   </ul>
@@ -112,7 +124,8 @@
 
   <table>
     <tr><th>カメラ</th><td>AR 表示に使用します。AR を使わない場合は必要ありません。</td></tr>
-    <tr><th>写真へのアクセス</th><td>背景にする写真を選ぶとき、および撮影した画像を保存するときに使用します。Android 13 以降では、選択した写真のみがアプリに渡されます。</td></tr>
+    <tr><th>写真へのアクセス</th><td>背景にする写真を選ぶとき、および撮影した画像を保存するときに使用します。Android 13 以降、および iOS では、選んだ写真のみがアプリに渡されます。</td></tr>
+    <tr><th>トラッキング（iOS）</th><td>広告をお客様の興味に合わせるために、許可を求めます。断っても本アプリのすべての機能が使えます。</td></tr>
     <tr><th>インターネット</th><td>広告の取得に使用します。</td></tr>
   </table>
 

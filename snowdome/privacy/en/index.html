@@ -13,7 +13,7 @@
   <p class="crumbs"><a href="/">ktkkumamoto</a> / <a href="/snowdome/">SnowDome</a> / Privacy Policy</p>
 
   <h1>Privacy Policy</h1>
-  <p class="meta">App: Snow Globe - Relaxing Seasons / スノードーム - 癒しの風景 (Android, <code>com.ktk.snowdome</code>) &middot; Last updated: 30 November 2026 &middot; <a href="/snowdome/privacy/">日本語</a></p>
+  <p class="meta">App: Snow Globe - Relaxing Seasons / スノードーム - 癒しの風景 (Android and iOS, <code>com.ktk.snowdome</code>) &middot; Last updated: 10 December 2026 &middot; <a href="/snowdome/privacy/">日本語</a></p>
 
   <p class="lead">
     This page explains how SnowDome (the app) handles information. The app requires no account,
@@ -27,7 +27,7 @@
     The app shows advertising through Google AdMob. To deliver and measure ads, AdMob may collect:
   </p>
   <ul>
-    <li>Advertising identifier (Android Advertising ID)</li>
+    <li>Advertising identifier (the Advertising ID on Android, Apple's Advertising Identifier / IDFA on iOS)</li>
     <li>Device information such as model, OS version and screen size</li>
     <li>Approximate region inferred from the IP address</li>
     <li>Records of ad impressions and clicks</li>
@@ -74,9 +74,18 @@
     receive personalised or non-personalised ads.
   </p>
   <p>
-    You can limit ad personalisation at any time by resetting or deleting your advertising ID in the
-    Android settings.
+    On iOS you will also see Apple's App Tracking Transparency prompt on first launch. Apple's
+    Advertising Identifier (IDFA) is used to serve and measure advertising only if you allow it.
+    <strong>Everything in the app works exactly the same if you decline</strong> &mdash; the ads you
+    see are simply less likely to match your interests.
   </p>
+  <p>
+    You can limit ad personalisation at any time in your device settings.
+  </p>
+  <ul>
+    <li>Android: reset or delete your advertising ID in Settings</li>
+    <li>iOS: Settings &rarr; Privacy &amp; Security &rarr; Tracking, and turn off permission for this app</li>
+  </ul>
 
   <h2>3. Sharing with third parties</h2>
   <p>
@@ -91,9 +100,9 @@
       Google uses this to serve and measure advertising.
     </li>
     <li>
-      <strong>Google Play Services for AR</strong><br>
-      Processes camera frames on your device to detect flat surfaces.
-      The images themselves are not sent anywhere.
+      <strong>AR plane detection</strong><br>
+      Google Play Services for AR on Android, and Apple's ARKit on iOS, process camera frames
+      on your device to find tables and floors. The images themselves are not sent anywhere.
     </li>
   </ul>
   <p>
@@ -111,7 +120,8 @@
 
   <table>
     <tr><th>Camera</th><td>Used for the AR view. Not needed if you do not use AR.</td></tr>
-    <tr><th>Photos</th><td>Used when picking a background photo and when saving a captured image. On Android 13 and later only the photo you select is shared with the app.</td></tr>
+    <tr><th>Photos</th><td>Used when picking a background photo and when saving a captured image. On Android 13 and later, and on iOS, only the photo you select is shared with the app.</td></tr>
+    <tr><th>Tracking (iOS)</th><td>Requested so that ads can match your interests. Everything in the app works if you decline.</td></tr>
     <tr><th>Internet</th><td>Used to fetch advertising.</td></tr>
   </table>
 
