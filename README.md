@@ -12,6 +12,10 @@ GitHub Pages で `https://ktkkumamoto.github.io/` に公開している。
 /snowdome/privacy/        プライバシーポリシー（日本語）
 /snowdome/privacy/en/     同（英語）
 /snowdome/support/        サポート・よくある質問
+/fogwindow/               くもりまど（同じ形）
+/hokuro/                  ほくろコレクションの紹介（/hokuro/en/ が英語）
+/hokuro/privacy/          プライバシーポリシー（/en/ が英語）
+/hokuro/support/          サポート・よくある質問（/en/ が英語）
 ```
 
 ## 方針
