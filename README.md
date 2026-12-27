@@ -14,6 +14,14 @@ GitHub Pages で `https://ktkkumamoto.github.io/` に公開している。
 /snowdome/support/        サポート・よくある質問
 /fogwindow/               くもりまど（同じ形）
 /jellyfish/               くらげのよる（同じ形）
+/hanabi/                  HANABI（同じ形）
+/hanabisimple/            花火シンプル（同じ形）
+/hanabitext/              打ち上げ花火文字（同じ形）
+/koifood/                 鯉に餌（同じ形）
+/dondonpower/             ドンドンパワー！（同じ形）
+/catdash/                 ねこダッシュ（同じ形）
+/teacat/                  お茶ねこ（同じ形）
+/tumipotato/              ツミポテト（同じ形）
 /hokuro/                  ほくろコレクションの紹介（/hokuro/en/ が英語）
 /hokuro/privacy/          プライバシーポリシー（/en/ が英語）
 /hokuro/support/          サポート・よくある質問（/en/ が英語）
